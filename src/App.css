@@ -1,0 +1,16 @@
+.app-body{
+    background: url("bg.png");
+    background-position: center center;
+    min-height: 100vh;
+    background-size: cover;
+    background-repeat: repeat;
+}
+
+.ul-body{
+    background: rgba(0, 0, 0, 0.267);
+    border: 1px solid gray;
+}
+
+.nav-body{
+    border-bottom: 1px solid gray;
+}
