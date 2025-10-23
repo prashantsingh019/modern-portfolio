@@ -31,21 +31,21 @@ const Navbar = () => {
         </div>
       </div>
       <ul className="flex gap-8 bg-[#44444E] px-5 py-2 rounded-full ul-body text-gray-200 font-medium">
-        <li className="hover:bg-white hover:text-black p-1 rounded-full">
+        <li className="hover:bg-gray-200 hover:text-black p-1 rounded-full">
           <FontAwesomeIcon icon={faHouse} /> Home
         </li>
-        <li className="hover:bg-white hover:text-black p-1 rounded-full">
+        <li className="hover:bg-gray-200 hover:text-black p-1 rounded-full">
           {" "}
           <FontAwesomeIcon icon={faUser} /> About
         </li>
-        <li className="hover:bg-white hover:text-black p-1 rounded-full">
+        <li className="hover:bg-gray-200 hover:text-black p-1 rounded-full">
           <FontAwesomeIcon icon={faGear} /> Skills
         </li>
-        <li className="hover:bg-white hover:text-black p-1 rounded-full">
+        <li className="hover:bg-gray-200 hover:text-black p-1 rounded-full">
           {" "}
           <FontAwesomeIcon icon={faFileLines} /> Projects
         </li>
-        <li className="hover:bg-white hover:text-black p-1 rounded-full">
+        <li className="hover:bg-gray-200 hover:text-black p-1 rounded-full">
           {" "}
           <FontAwesomeIcon icon={faEnvelope} /> Contact
         </li>
