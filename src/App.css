@@ -24,7 +24,11 @@ html{
 button,li{
     cursor: pointer;
 }
-
+.skills-gallery{
+    display: grid;
+    grid-template-columns: repeat(6,1fr);
+    grid-template-rows: repeat(2,140px);
+}
 @media  screen and (max-width:1024px) {
     .hero-wrapper{
         background-color: aqua;
