@@ -64,8 +64,8 @@ const skills = [
 ]
 function Skills() {
   return (
-    <div className='w-[96%] h-screen m-auto flex flex-col items-center '>
-         <h1 className="text-[2.5rem] font-bold" >Skills & Tech Stack</h1>
+    <div className='w-[96%] m-auto flex flex-col items-center'>
+         <h1 className="text-[2.5rem] font-bold skill-intro" >Skills & Tech Stack</h1>
          <div className="skills-gallery w-full">
               {
                 skills.map((skill) => {

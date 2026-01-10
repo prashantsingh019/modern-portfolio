@@ -9,30 +9,30 @@ import { faEnvelope } from "@fortawesome/free-solid-svg-icons";
 const Hero = () => {
   return (
     <div className="w-[90%] m-auto p-10 flex flex-col items-center gap-5 hero-wrapper">
-      <div className="text-[1.125rem] py-2 px-4 rounded-full border-4 border-red-300">
+      <div className="welcome-btn text-[1.125rem] py-2 px-4 rounded-full border-4 border-red-300">
         🌟 Welcome to My Portfolio
       </div>
-      <h1 className="text-[6rem] font-bold leading-none">
+      <h1 className="text-[6rem] font-bold leading-none hero-text">
         <span className="text-red-300">Frontend Developer </span>
         <br /> & Passionate <span className="text-cyan-200">Coder.</span>
       </h1>
-      <p className="text-[1.5rem] text-center">
+      <p className="text-2xl text-center para">
         I build stunning, high-performance web apps using <br /> the latest
         technologies.
       </p>
-      <p className="text-2xl text-center">
+      <p className="text-2xl text-center para">
         Dedicated to building precise, high-quality web interfaces <br /> that
         delight users
       </p>
       <div className="flex items-center gap-4 p-4">
-        <button className="text-lg py-2 px-4 rounded-full bg-teal-500 font-semibold">
+        <button className="text-lg py-2 px-4 rounded-full bg-teal-500 font-semibold btn-cta">
           Explore my portfolio
         </button>
-        <button className="text-lg py-2 px-4 rounded-full font-semibold active:bg-green-300 transition duration-300 ease-in-out">
+        <button className="text-lg py-2 px-4 rounded-full font-semibold active:bg-green-300 transition duration-300 ease-in-out btn-cta">
           <a href="public\PrashantSingh_InternshalaResume.pdf">Download CV</a>
         </button>
       </div>
-      <div className="text-5xl flex gap-5 px-5 py-2 rounded-full border-gray-100 border">
+      <div className="text-5xl flex gap-5 px-5 py-2 rounded-full border-gray-100 border contact-btns">
         <button>
           <a href="https://github.com/prashantsingh019">
             {" "}

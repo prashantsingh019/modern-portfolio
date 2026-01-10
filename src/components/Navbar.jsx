@@ -30,7 +30,7 @@ const Navbar = () => {
           </div>
         </div>
       </div>
-      <ul className="flex gap-8 bg-[#44444E] px-5 py-2 rounded-full ul-body text-gray-200 font-medium">
+      <ul className="nav-list flex gap-8 bg-[#44444E] px-5 py-2 rounded-full ul-body text-gray-200 font-medium">
         <li className="hover:bg-gray-200 hover:text-black p-1 rounded-full">
           <FontAwesomeIcon icon={faHouse} /> Home
         </li>
