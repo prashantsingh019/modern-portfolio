@@ -1,37 +1,220 @@
-*{
-    box-sizing: border-box;
+* {
+  box-sizing: border-box;
 }
-html{
+html {
+  font-size: 16px;
+}
+.app-body {
+  background: url("bg.png");
+  background-position: center center;
+  min-height: 100vh;
+  background-size: cover;
+  background-repeat: repeat;
+}
+
+.ul-body {
+  background: rgba(0, 0, 0, 0.267);
+  border: 1px solid gray;
+}
+
+.nav-body {
+  border-bottom: 1px solid gray;
+}
+
+button,
+li {
+  cursor: pointer;
+}
+.skills-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  grid-template-rows: repeat(2, 140px);
+}
+
+.project-sect-body {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
+
+.form-body input {
+  width: 98%;
+  border: 1px solid rgb(49, 46, 46);
+  background: #80808059;
+  padding: 0px 2px;
+  border-radius: 4px;
+}
+.form-body textarea {
+  border: 1px solid white;
+  width: 98%;
+  border: 1px solid rgb(49, 46, 46);
+  background: #80808059;
+  border-radius: 4px;
+  padding: 0px 2px;
+}
+.form-body {
+  width: 90%;
+  max-width: 680px;
+  margin: auto;
+  padding: 4px;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.form-body button {
+  background: #80808059;
+  width: 98%;
+  padding: 4px 2px;
+  border-radius: 4px;
+}
+
+/* Media Queries */
+
+@media (max-width: 480px) {
+  .nav-list {
+    flex-direction: column;
+    border-radius: 0px;
+    display: none;
+  }
+  .skills-gallery {
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(2, 86px);
+    gap: 3px 3px;
+    margin-top: 4px;
+  }
+  .welcome-btn {
+    font-size: 12px;
+    padding: 0.5em;
+  }
+  .hero-text {
+    font-size: 60px;
+  }
+  .hero-wrapper {
+    width: 100%;
+    padding: 6px 24px;
+    gap: 6px;
+  }
+  .para {
     font-size: 16px;
-}
-.app-body{
-    background: url("bg.png");
-    background-position: center center;
-    min-height: 100vh;
-    background-size: cover;
-    background-repeat: repeat;
-}
-
-.ul-body{
-    background: rgba(0, 0, 0, 0.267);
-    border: 1px solid gray;
-}
-
-.nav-body{
-    border-bottom: 1px solid gray;
-}
-
-button,li{
-    cursor: pointer;
-}
-.skills-gallery{
+    text-align: left;
+    line-height: 1.2;
+    width: 100%;
+  }
+  .btn-cta {
+    font-size: 14px;
+  }
+  .contact-btns {
+    font-size: 30px;
+  }
+  .about-heading {
+    font-size: 20px;
+  }
+  .below-about {
+    width: 110px;
+    height: 5px;
+  }
+  .intro {
+    font-size: 16px;
+  }
+  .profile {
+    flex-direction: column-reverse;
+  }
+  .left-profile {
+    width: 94%;
+  }
+  .right-profile {
+    width: 50%;
+  }
+  .qualification {
+    font-size: 16px;
+  }
+  .about-content {
+    font-size: 13px;
+  }
+  .skill-intro {
+    font-size: 20px;
+  }
+  .skill-logo {
+    width: 40px;
+  }
+  .skill-name {
+    font-size: 12px;
+    margin-top: -3px;
+  }
+  .card {
+    /* background: green; */
+    padding: 5px 2px;
+    height: 100%;
+    width: 100%;
+  }
+  .project-intro {
+    font-size: 20px;
+  }
+  .project-sect-body {
     display: grid;
-    grid-template-columns: repeat(6,1fr);
-    grid-template-rows: repeat(2,140px);
-}
-@media  screen and (max-width:1024px) {
-    .hero-wrapper{
-        background-color: aqua;
-        width: 100%;
-    }
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: 4px;
+  }
+  .project-title {
+    font-size: 13px;
+    line-height: 1.2;
+  }
+  .proj-desc {
+    font-size: 12px;
+    line-height: 1.2;
+  }
+  .btn-proj {
+    font-size: 12px;
+    /* margin-bottom: 2px; */
+    border: 1px solid white;
+    padding: 0.15em 0.19em;
+    border-radius: 999px;
+  }
+  .proj-card {
+    padding: 4px;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+  }
+  .btns-sect {
+    margin-top: 4px;
+  }
+  .get-text {
+    font-size: 20px;
+  }
+  .get-text-u {
+    width: 130px;
+    height: 4px;
+  }
+  .form-body input {
+    width: 98%;
+    border: 1px solid rgb(49, 46, 46);
+    background: #80808059;
+    padding: 0px 2px;
+    border-radius: 4px;
+  }
+  .form-body textarea {
+    border: 1px solid white;
+    width: 98%;
+    border: 1px solid rgb(49, 46, 46);
+    background: #80808059;
+    border-radius: 4px;
+    padding: 0px 2px;
+  }
+  .form-body {
+    width: 90%;
+    margin: auto;
+    padding: 4px;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .form-body button {
+    background: #80808059;
+    width: 98%;
+    padding: 4px 2px;
+    border-radius: 4px;
+  }
 }
